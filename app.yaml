@@ -1,0 +1,7 @@
+kind: wasmer.io/App.v0
+name: sportify
+package: .
+
+locality:
+  regions:
+    - fr-roub1
